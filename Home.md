@@ -2,7 +2,7 @@ Welcome to the dBias wiki!
 
 This project aims at debunking some of the potential biases in human-centric datasets. 
 Any machine learning system is as good as the data it is trained on. It is possible that the machine learning system to catch some of the sensitive biases present due to the inherent bias in the dataset.
-dBias framework provides visualization of the dataset to expose weaknesses in the distribution which can prompt the system to learn bias unknowingly.
+{dBias} framework provides visualization of the dataset to expose weaknesses in the distribution which can prompt the system to learn bias unknowingly.
 
 Some of the articles to refer to:
 1. https://enterprisersproject.com/article/2016/9/reduce-biases-machine-learning-start-openly-discussing-problem
