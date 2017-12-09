@@ -1,0 +1,15 @@
+Welcome to the dBias wiki!
+
+Some of the articles to refer to:
+1. https://enterprisersproject.com/article/2016/9/reduce-biases-machine-learning-start-openly-discussing-problem
+2. https://www.mckinsey.com/business-functions/risk/our-insights/controlling-machine-learning-algorithms-and-their-biases
+3. http://www.cs.virginia.edu/~vicente/files/bias.pdf
+4. https://www.graphcore.ai/posts/removing-bias-from-machine-learning
+
+Some candidate datasets:
+0. Adult Dataset (UCI-ML) - http://archive.ics.uci.edu/ml/machine-learning-databases/adult/
+1. Titanic Survival Dataset - https://www.kaggle.com/c/titanic/data
+2. Bank Marketing - http://archive.ics.uci.edu/ml/datasets/Bank+Marketing
+3. H1-B dataset - https://www.kaggle.com/nsharan/h-1b-visa
+4. FIFA 18 dataset - https://www.kaggle.com/skalskip/fifa-18-data-exploration-and-d3-js-visualization/
+
