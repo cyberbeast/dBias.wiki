@@ -7,9 +7,9 @@ Some of the articles to refer to:
 4. https://www.graphcore.ai/posts/removing-bias-from-machine-learning
 
 Some candidate datasets:
-0. Adult Dataset (UCI-ML) - http://archive.ics.uci.edu/ml/machine-learning-databases/adult/
-1. Titanic Survival Dataset - https://www.kaggle.com/c/titanic/data
-2. Bank Marketing - http://archive.ics.uci.edu/ml/datasets/Bank+Marketing
-3. H1-B dataset - https://www.kaggle.com/nsharan/h-1b-visa
-4. FIFA 18 dataset - https://www.kaggle.com/skalskip/fifa-18-data-exploration-and-d3-js-visualization/
+1. Adult Dataset (UCI-ML) - http://archive.ics.uci.edu/ml/machine-learning-databases/adult/
+2. Titanic Survival Dataset - https://www.kaggle.com/c/titanic/data
+3. Bank Marketing - http://archive.ics.uci.edu/ml/datasets/Bank+Marketing
+4. H1-B dataset - https://www.kaggle.com/nsharan/h-1b-visa
+5. FIFA 18 dataset - https://www.kaggle.com/skalskip/fifa-18-data-exploration-and-d3-js-visualization/
 
